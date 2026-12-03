@@ -189,3 +189,9 @@ Python automation · document processing · workflow integrations · finance ope
 **[Company website](https://nextgentechdev.com)** · **[GitHub](https://github.com/rajachanna)** · **[Client project brief](docs/CLIENT_BRIEF.md)**
 
 <sub>MIT licensed. Engineering prototype only — not accounting, legal, tax or financial advice; no claims of production readiness, vendor verification or guaranteed business outcomes.</sub>
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
